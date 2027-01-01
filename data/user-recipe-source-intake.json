@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "status": "transcribed; primary website research blocked by environment policy",
+  "recipes": [
+    {
+      "creator": "Panacea Palm",
+      "sourceType": "user-supplied-screenshots",
+      "sourceUrl": null,
+      "evidence": "15 screenshots supplied in this chat, covering two public post captions. No individual post URL supplied.",
+      "verificationScope": "Ingredients, instructions and creator-stated nutrition transcribed from the supplied captions. This does not establish independent kitchen testing or verified nutrition.",
+      "copyrightNote": "User-supplied recipe material; factual quantities retained and methods summarized. No creator photographs are bundled with the app.",
+      "id": "source-panacea-butter-chicken-pasta",
+      "name": "Butter Chicken Pasta",
+      "category": "Dinner",
+      "servings": 5,
+      "ingredients": [
+        {
+          "name": "Boneless skinless chicken thighs",
+          "quantity": 800,
+          "unit": "g",
+          "preparation": "Trimmed and diced"
+        },
+        {
+          "name": "0% Greek yoghurt",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Lemon",
+          "quantity": 0.5,
+          "unit": "piece",
+          "preparation": "Juice only"
+        },
+        {
+          "name": "Fresh ginger",
+          "quantity": 1,
+          "unit": "tbsp",
+          "preparation": "Grated"
+        },
+        {
+          "name": "Garlic",
+          "quantity": 4,
+          "unit": "cloves",
+          "preparation": "Grated"
+        },
+        {
+          "name": "Garam masala",
+          "quantity": 1,
+          "unit": "tsp",
+          "component": "Marinade"
+        },
+        {
+          "name": "Turmeric",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "name": "Cumin",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "name": "Paprika",
+          "quantity": 2,
+          "unit": "tsp",
+          "component": "Marinade"
+        },
+        {
+          "name": "Salt",
+          "quantity": 1,
+          "unit": "tsp",
+          "component": "Marinade"
+        },
+        {
+          "name": "Chilli powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "name": "Tomato passata",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Tomato purée",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Butter",
+          "quantity": 15,
+          "unit": "g",
+          "preparation": "Melted"
+        },
+        {
+          "name": "Sugar",
+          "quantity": 1,
+          "unit": "tsp",
+          "alternatives": [
+            "Honey"
+          ],
+          "note": "The source allows sugar or honey; they are alternatives, not both."
+        },
+        {
+          "name": "Onion powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "name": "Garam masala",
+          "quantity": 1,
+          "unit": "tsp",
+          "component": "Sauce"
+        },
+        {
+          "name": "Paprika",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "component": "Sauce"
+        },
+        {
+          "name": "Salt",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "component": "Sauce"
+        },
+        {
+          "name": "Protein pasta",
+          "quantity": 350,
+          "unit": "g",
+          "preparation": "Dry weight",
+          "sourceProduct": "Barilla Protein+ penne"
+        },
+        {
+          "name": "Light evaporated milk",
+          "quantity": 180,
+          "unit": "ml"
+        },
+        {
+          "name": "Light cream cheese",
+          "quantity": 50,
+          "unit": "g"
+        }
+      ],
+      "optionalGarnishes": [
+        {
+          "name": "Fresh coriander",
+          "quantity": null,
+          "unit": null,
+          "note": "Optional garnish; quantity not supplied."
+        },
+        {
+          "name": "Single cream",
+          "quantity": null,
+          "unit": null,
+          "note": "Optional garnish; quantity not supplied. Do not silently include an invented amount in nutrition or shopping."
+        }
+      ],
+      "method": [
+        "Mix the yoghurt, lemon juice, ginger, garlic and marinade spices in a baking dish. Add the trimmed, diced chicken thighs and coat thoroughly.",
+        "Mix in the passata, tomato purée, melted butter, sugar or honey, onion powder and sauce spices. Wipe the sides of the dish down.",
+        "Bake uncovered at 180°C fan or 200°C conventional for 30–35 minutes, stirring halfway. Check that the chicken reaches 75°C internally; the sauce should be deep orange.",
+        "Meanwhile, cook the protein pasta in salted water until al dente. Reserve a mug of pasta water before draining.",
+        "Leave the baked chicken and sauce to rest for 1–2 minutes. Stir in the evaporated milk and cream cheese until creamy, then fold in the cooked pasta. Loosen with reserved pasta water if needed and portion into five servings. Coriander and single cream are optional garnishes."
+      ],
+      "sourceNutritionClaims": [
+        {
+          "basis": "per serving, batch divided into 5",
+          "kcal": 521,
+          "proteinG": 46,
+          "carbohydrateG": 53,
+          "fatG": 11,
+          "status": "creator-stated, not independently verified",
+          "optionalGarnishesIncluded": "not specified"
+        }
+      ],
+      "sourceTime": {
+        "ovenMinutes": [
+          30,
+          35
+        ],
+        "ovenFanC": 180,
+        "ovenConventionalC": 200,
+        "restMinutes": [
+          1,
+          2
+        ],
+        "totalMinutes": null
+      },
+      "reviewNotes": [
+        "The full main-ingredient list, five-serving yield and method are visible across the supplied screenshots.",
+        "Retain source measures; any volume-to-weight conversions used for shopping or estimated nutrition must be labelled.",
+        "Do not adopt the caption’s 5–6-day chilled storage claim. Add current conservative food-storage guidance separately and freeze later portions."
+      ]
+    },
+    {
+      "creator": "Panacea Palm",
+      "sourceType": "user-supplied-screenshots",
+      "sourceUrl": null,
+      "evidence": "15 screenshots supplied in this chat, covering two public post captions. No individual post URL supplied.",
+      "verificationScope": "Ingredients, instructions and creator-stated nutrition transcribed from the supplied captions. This does not establish independent kitchen testing or verified nutrition.",
+      "copyrightNote": "User-supplied recipe material; factual quantities retained and methods summarized. No creator photographs are bundled with the app.",
+      "id": "source-panacea-caramelised-onion-chicken-pasta",
+      "name": "Caramelised Onion Chicken Pasta",
+      "category": "Lunch",
+      "servings": 4,
+      "alternativeSourceServings": [
+        5
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken breast",
+          "quantity": 650,
+          "unit": "g"
+        },
+        {
+          "name": "Paprika",
+          "quantity": 1,
+          "unit": "tsp",
+          "component": "Chicken seasoning"
+        },
+        {
+          "name": "Garlic powder",
+          "quantity": 1,
+          "unit": "tsp",
+          "component": "Chicken seasoning"
+        },
+        {
+          "name": "Onion powder",
+          "quantity": 1,
+          "unit": "tsp",
+          "component": "Chicken seasoning"
+        },
+        {
+          "name": "Oregano",
+          "quantity": 1,
+          "unit": "tsp",
+          "component": "Chicken seasoning"
+        },
+        {
+          "name": "Salt",
+          "quantity": 1,
+          "unit": "tsp",
+          "component": "Chicken seasoning"
+        },
+        {
+          "name": "Black pepper",
+          "quantity": 1,
+          "unit": "tsp",
+          "component": "Chicken seasoning"
+        },
+        {
+          "name": "Chilli powder",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "component": "Chicken seasoning"
+        },
+        {
+          "name": "Oil",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "name": "White onion",
+          "quantity": 1,
+          "unit": "large piece",
+          "alternatives": [
+            "2 medium white onions"
+          ],
+          "preparation": "Sliced"
+        },
+        {
+          "name": "Onion seasoning",
+          "quantity": null,
+          "unit": null,
+          "sourceText": "seasonings with 1/2 tsp paprika, salt, Italian herbs",
+          "note": "The grouped caption does not unambiguously give separate measures for salt and Italian herbs. Preserve the wording until checked."
+        },
+        {
+          "name": "Garlic",
+          "quantity": 2,
+          "unit": "small heads",
+          "preparation": "Tops removed to expose cloves"
+        },
+        {
+          "name": "Sun-dried tomatoes",
+          "quantity": 2,
+          "unit": "tbsp",
+          "preparation": "Chopped"
+        },
+        {
+          "name": "Parmesan",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Light evaporated milk",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Light cream cheese",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Fresh parsley",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Pasta",
+          "quantity": 300,
+          "unit": "g",
+          "preparation": "Dry weight; creator used fusilli"
+        },
+        {
+          "name": "Lemon juice",
+          "quantity": 1,
+          "unit": "squeeze",
+          "note": "The source says a squeeze, without a measured volume."
+        }
+      ],
+      "method": [
+        "Oil and season the chicken breast and sliced onions. Place them in a baking dish with the garlic heads, tops removed.",
+        "Cover with foil and bake at 180°C fan or 200°C conventional. The initial covered cooking duration is not visible in the supplied caption. Check that the chicken reaches 75°C internally; return it to the oven for another 5–10 minutes if needed. Remove the cooked chicken and shred it with two forks.",
+        "Add the chopped sun-dried tomatoes. Return the onions and garlic to the oven for 10–20 minutes, until browned and caramelised. If the garlic needs longer, wrap it in foil and return it to the oven.",
+        "Mix the sauce ingredients into the warm baking dish until creamy. Add the pasta, cooked separately until al dente, the shredded chicken and a squeeze of lemon juice. Mix and portion into four or five servings."
+      ],
+      "sourceNutritionClaims": [
+        {
+          "basis": "per serving, batch divided into 4",
+          "kcal": 566,
+          "proteinG": 53,
+          "carbohydrateG": 66,
+          "fatG": 7,
+          "status": "creator-stated, not independently verified"
+        },
+        {
+          "basis": "per serving, batch divided into 5",
+          "kcal": 453,
+          "proteinG": 43,
+          "carbohydrateG": 55,
+          "fatG": 6,
+          "status": "creator-stated, not independently verified"
+        }
+      ],
+      "sourceTime": {
+        "initialCoveredOvenMinutes": null,
+        "finishingOvenMinutes": [
+          10,
+          20
+        ],
+        "ovenFanC": 180,
+        "ovenConventionalC": 200,
+        "totalMinutes": null
+      },
+      "reviewNotes": [
+        "Initial covered bake duration is not visible. Do not invent a time and attribute it to the creator.",
+        "Confirm the grouped onion-seasoning amounts before treating the entire ingredient list as measured.",
+        "Retain the source’s four-or-five-serving alternatives and separate creator macro claims."
+      ]
+    }
+  ]
+}
