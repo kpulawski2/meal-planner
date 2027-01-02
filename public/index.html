@@ -329,7 +329,6 @@ function recipeSourceDetails(recipe){
  return translation+review+extraCredits+'<details class="planner-help"><summary>Recipe credits & changes</summary><p>'+escape(recipe.attribution||recipe.sourceName||'')+'</p><p>'+escape(recipe.modifications||'')+'</p>'+(/^https:\/\/en\.wikibooks\.org\//i.test(history)?'<a href="'+escape(history)+'" target="_blank" rel="noopener noreferrer">Contributor history ↗</a>':'')+'</details>';
 }
 async function loadRecipeLibrary(force=false){
- if(typeof SourceRecipesCore!=='undefined'&&!JSON.stringify([state.week,state.nextWeek,state.planHistory,state.leftovers,state.foodLog]).includes('web-')){recipeLibraryState={status:'ready',count:window.SOURCE_CHECKED_RECIPES.length,error:''};return recipeLibraryState;}
  if(recipeLibraryPromise&&!force)return recipeLibraryPromise;
  recipeLibraryState={...recipeLibraryState,status:'loading',error:''};
  recipeLibraryPromise=(async()=>{try{
