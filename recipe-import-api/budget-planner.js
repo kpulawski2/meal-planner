@@ -208,7 +208,7 @@ function safePools(rows, slots, stock, people, days, books, profile, favorites) 
   }
   return slots.map(slot => {
     const chosen = profile.varietyMode === 'Repeat favourites' ? profile.repeatMeals?.[slot] : null;
-    const eligible = rows.filter(row => (!chosen || row.id === chosen) && !row.cookedOnly && Macros.complete(row.n, profile) && Intent.allowed(row, profile) && row.priceable && (row.cat === slot || slot === 'Snack' && row.cat === 'Fruit'));
+    const eligible = rows.filter(row => (!chosen || row.id === chosen) && !row.cookedOnly && !row.retainedOnly && row.automaticMeal !== false && Macros.complete(row.n, profile) && Intent.allowed(row, profile) && row.priceable && (row.cat === slot || slot === 'Snack' && row.cat === 'Fruit'));
     const value = eligible.slice().sort((a, b) => a.linear / Math.max(1, a.n.kcal + a.n.p * 10) - b.linear / Math.max(1, b.n.kcal + b.n.p * 10) || a.id.localeCompare(b.id));
     const protein = eligible.slice().sort((a, b) => a.linear / Math.max(.1, a.n.p) - b.linear / Math.max(.1, b.n.p) || a.id.localeCompare(b.id));
     const favoritesSorted = eligible.filter(row => row.preference).sort((a, b) => b.preference - a.preference || a.linear - b.linear);
@@ -243,6 +243,7 @@ function currentDay(request, name, rowsById, slots, people) {
   if (!day || day.meals?.length !== slots.length) return null;
   const rows = day.meals.map(id => rowsById.get(id)); if (rows.some((row, slot) => !row || !(row.cat === slots[slot] || slots[slot] === 'Snack' && row.cat === 'Fruit'))) return null;
   const factors = rows.map((_, slot) => Number(request.mealServings?.[`${name}::${slot}`]) / people || 1);
+  if(rows.some((row,slot)=>row.retainedOnly&&!request.locked?.[`${name}::${slot}`]))return null;
   if (rows.some((row, slot) => row.cookedOnly && (request.cookedMeals?.[`${name}::${slot}`]?.servings || 0) + EPS < factors[slot] * people)) return null;
   return { rows, factors, name };
 }
@@ -251,7 +252,7 @@ function withLocks(template, name, request, rowsById, targets, people, slots) {
   const dayIndex=Core.dayNames(Number(request.profile.days)||7).indexOf(name);
   const locked = slots.map((_, slot) => Boolean(request.locked?.[`${name}::${slot}`]));
   if (!locked.some(Boolean)) {
-    if(!template.rows.every(row=>Intent.allowed(row,request.profile,dayIndex)))return null;
+    if(template.rows.some(row=>row.retainedOnly)||!template.rows.every(row=>Intent.allowed(row,request.profile,dayIndex)))return null;
     if(template.rows.some((row,index)=>Core.portionFactor(row,request.profile)!=null&&Math.abs(template.factors[index]-Core.portionFactor(row,request.profile))>EPS)){
       const choice=portionChoices(template.rows,targets,[],request.profile)[0];return choice?{rows:template.rows,factors:choice.factors,name}:null;
     }
@@ -558,7 +559,7 @@ export async function optimizeMealPlan(request, { signal } = {}) {
     if (index % 8 === 7) { signal?.throwIfAborted(); await yieldToWorker(); }
   }
   const pools = safePools(recipes, slots, stock, people, daysCount, books, profile, favorites), warnings = [];
-  mealCoverage = slots.map(category=>{const selected=recipes.filter(row=>!row.cookedOnly&&(profile.varietyMode!=='Repeat favourites'||!profile.repeatMeals?.[category]||row.id===profile.repeatMeals[category])&&Intent.allowed(row,profile)&&(row.cat===category||category==='Snack'&&row.cat==='Fruit')),complete=selected.filter(row=>Macros.complete(row.n,profile)&&row.known);return {category,selected:selected.length,complete:complete.length,priced:complete.filter(row=>row.priceable).length,unpricedIngredients:[...new Set(complete.filter(row=>!row.priceable).flatMap(row=>row.ings.filter(([name,,unit])=>!Core.isCookingWater(name)&&!Number.isFinite(books.get(bookKey(name,Core.unitMeta(unit,name).dim))?.unitCost)).map(ing=>ing[0])))].slice(0,12)};});
+  mealCoverage = slots.map(category=>{const selected=recipes.filter(row=>!row.cookedOnly&&!row.retainedOnly&&row.automaticMeal!==false&&(profile.varietyMode!=='Repeat favourites'||!profile.repeatMeals?.[category]||row.id===profile.repeatMeals[category])&&Intent.allowed(row,profile)&&(row.cat===category||category==='Snack'&&row.cat==='Fruit')),complete=selected.filter(row=>Macros.complete(row.n,profile)&&row.known);return {category,selected:selected.length,complete:complete.length,priced:complete.filter(row=>row.priceable).length,unpricedIngredients:[...new Set(complete.filter(row=>!row.priceable).flatMap(row=>row.ings.filter(([name,,unit])=>!Core.isCookingWater(name)&&!Number.isFinite(books.get(bookKey(name,Core.unitMeta(unit,name).dim))?.unitCost)).map(ing=>ing[0])))].slice(0,12)};});
   const emptyPools = pools.some(pool => !pool.length);
   // Previously cooked/kept meals retain their actual portions. Include their
   // bounded day configurations without letting them resize untouched days.

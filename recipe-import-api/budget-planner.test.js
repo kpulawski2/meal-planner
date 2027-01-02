@@ -333,3 +333,9 @@ test('nutrition-specific ingredient matching excludes low-protein style yoghurt 
     ['Noodles', 'IndoMie Mi Goreng Instant Noodles 80g', 'Food cupboard > Instant Noodles'],
   ]) assert.equal(rankCatalogCandidates(query, [candidate(name, category)], 'mass').length, 0, `${query}: ${name}`);
 });
+
+test('retired recipes can remain in a locked historical slot but never fill new automatic slots',async()=>{
+ const old={...fixtureRecipes.find(r=>r.id==='dinner'),id:'retired-dinner',name:'Historical dinner',retainedOnly:true};
+ const result=await optimize({profile:{...profile,days:2,budget:100},recipes:[...fixtureRecipes,old],week:[{day:'Monday',meals:['breakfast','lunch',old.id,'snack']}],locked:{'Monday::2':true},mealServings:{'Monday::2':1}});
+ assert.equal(result.status,'feasible',JSON.stringify(result.warnings));assert.equal(result.week[0].meals[2],old.id);assert.equal(result.week.flatMap(day=>day.meals).filter(id=>id===old.id).length,1);
+});
