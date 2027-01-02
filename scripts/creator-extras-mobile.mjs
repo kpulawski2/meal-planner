@@ -6,14 +6,14 @@ export async function creatorExtrasChecks(page,output){
  const retained=['profile','mealServings','pantry','leftovers','foodLog','pantryLedger','shopping','purchases'];
  try{
   await page.evaluate(()=>showTab('recipes'));await page.getByRole('button',{name:'Eliya Eats',exact:true}).click();
-  assert.match(await page.locator('#recipeResultCount').innerText(),/of 157 recipes/);
+  assert.match(await page.locator('#recipeResultCount').innerText(),/of 32 recipes/);
   await page.locator('#recipeSearch').fill('chicken funghi');assert.equal(await page.locator('#recipeResults .recipe-card').count(),1);
   await page.locator('#recipeResults').getByRole('button',{name:'View recipe',exact:true}).click();
-  assert.equal(await page.locator('#recipeTargetServings').inputValue(),'1');assert.match(await page.locator('#recipeIngredientPreview').innerText(),/180 g/);
-  const source=page.locator('#sheet').getByRole('link',{name:'View creator recipe ↗',exact:true});assert.ok((await source.getAttribute('href')).startsWith('https://eliyaeats.com/lighter-creamy'));
-  assert.match(await page.locator('#sheet').innerText(),/75°C for 30 seconds/);await page.locator('#sheet .close').click();
-  await page.getByRole('button',{name:'Sauces & sides',exact:true}).click();await page.locator('#recipeSearch').fill('garlic lemon yoghurt');
-  await page.locator('[data-recipe-id="extra-pairing-garlic-yoghurt"]').getByRole('button',{name:'View recipe',exact:true}).click();await page.locator('#sheet').getByRole('button',{name:'Pair with a meal',exact:true}).click();
+  assert.equal(await page.locator('#recipeTargetServings').inputValue(),'1');assert.match(await page.locator('#recipeIngredientPreview').innerText(),/125 g/);
+  const source=page.locator('#sheet').getByRole('link',{name:'View original recipe ↗',exact:true});assert.ok((await source.getAttribute('href')).startsWith('https://eliyaeats.com/lighter-creamy'));
+  assert.match(await page.locator('#sheet').innerText(),/4–5 minutes/);await page.locator('#sheet .close').click();
+  await page.evaluate(()=>openPairingRecipes());await page.locator('#recipeSearch').fill('garlic lemon yoghurt');
+  await page.locator('#recipeResults [data-recipe-id="extra-pairing-garlic-yoghurt"]').first().getByRole('button',{name:'View recipe',exact:true}).click();await page.locator('#sheet').getByRole('button',{name:'Pair with a meal',exact:true}).click();
   await page.locator('#mealExtraTarget').waitFor();assert.ok(await page.locator('#mealExtraTarget option').count()>0);await page.locator('#sheet .close').click();
   await page.evaluate(()=>MealExtrasUI.open('Monday',2));await page.locator('#mealExtraCap').fill('100');
   await page.locator('#mealExtraSauce').selectOption('extra-pairing-garlic-yoghurt');await page.locator('#mealExtraSideAmount').selectOption('0.5');await page.locator('#mealExtraSide').selectOption('extra-pairing-rice');
@@ -35,7 +35,7 @@ export async function creatorExtrasChecks(page,output){
   await page.evaluate(()=>MealExtrasUI.open('Monday',2));assert.equal(await page.locator('#mealExtraCap').inputValue(),'100');assert.equal(await page.locator('#mealExtraSauce').inputValue(),'extra-pairing-garlic-yoghurt');assert.equal(await page.locator('#mealExtraSideAmount').inputValue(),'0.5');
   await page.locator('#mealExtraSauce').selectOption('');await page.locator('#mealExtraSide').selectOption('');await page.locator('#mealExtraCap').fill('0');await page.locator('#mealExtraSave').click();assert.equal(await page.evaluate(()=>state.week[0].meals[2]),saved.week[0].meals[2]);
   for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:900});await page.evaluate(()=>MealExtrasUI.open('Monday',2));assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.equal(await page.locator('#mealExtraSave').isVisible(),true);await page.locator('#sheet .close').click();}
-  return {creatorRecipes:157,sourceAndOnePortion:true,pairFromLibrary:true,capEnforced:true,storageFailureRecovery:true,mealAndQuantitiesPreserved:true,shoppingIngredients:true,componentCookingAmounts:true,sharedPreparation:true,individualCaps:true,diary:true,reload:true,remove:true,layouts:true};
+  return {creatorRecipes:32,sourceAndOnePortion:true,pairFromLibrary:true,capEnforced:true,storageFailureRecovery:true,mealAndQuantitiesPreserved:true,shoppingIngredients:true,componentCookingAmounts:true,sharedPreparation:true,individualCaps:true,diary:true,reload:true,remove:true,layouts:true};
  }finally{
   await page.evaluate(({saved,priorIds})=>{closeModal();state=saved;const ids=new Set(priorIds);recipes=recipes.filter(row=>ids.has(row.id));localStorage.setItem('mealPlannerState',JSON.stringify(state));clearRecipeFilters();renderAll();},{saved,priorIds});await page.setViewportSize({width:390,height:844});
  }

@@ -1,0 +1,1625 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2027-01-02T02:10:22.451777+00:00",
+  "scope": "Source ingredients, yields and cooking procedures checked against primary publisher pages or the supplied captions. Not independent kitchen testing or laboratory nutrition verification. Methods summarized in new wording; no source photographs or complete article prose reproduced.",
+  "recipes": [
+    {
+      "id": "source-eliya-apple-pie-protein-pancake-bowls-with-gooey-custard-middle-meal-prep-banana-free-recipe",
+      "title": "Apple Pie Protein Pancake Bowls with Gooey Custard Middle- meal prep & banana free recipe",
+      "source": "https://eliyaeats.com/apple-pie-protein-pancake-bowls-with-gooey-custard-middle-meal-prep-banana-free-recipe/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:22.437799+00:00",
+      "pageHash": "fbe8a84f6b407efeb8cc7ba1a53fe56ef112741586535d8c6104f49c2604689d",
+      "sourceIngredientCount": 16,
+      "normalisedIngredientCount": 15,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 475.0,
+        "p": 37.0,
+        "c": 58.0,
+        "f": 9.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "The source lists pancake batter amounts per bowl and instructs making four bowls. Those amounts are multiplied by four; the apple component is already a batch."
+    },
+    {
+      "id": "source-eliya-beef-creamy-gochujang-brothy-rice-bowls-high-protein-dinner-idea",
+      "title": "Beef & Creamy Gochujang Brothy Rice Bowls",
+      "source": "https://eliyaeats.com/beef-creamy-gochujang-brothy-rice-bowls-high-protein-dinner-idea/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:19.455279+00:00",
+      "pageHash": "c9a5d1eead6ab1f44578bf7d972013e1888a967285c6e303c314db82c4f9a734",
+      "sourceIngredientCount": 17,
+      "normalisedIngredientCount": 17,
+      "sourceYield": "2",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 620.0,
+        "p": 44.0,
+        "c": 68.0,
+        "f": 19.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-blueberry-white-chocolate-protein-pancake-bowls-great-for-meal-prep-and-no-banana-needed",
+      "title": "Blueberry White Chocolate Protein Pancake Bowls- great for meal prep and no banana needed!",
+      "source": "https://eliyaeats.com/blueberry-white-chocolate-protein-pancake-bowls-great-for-meal-prep-and-no-banana-needed/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:22.212823+00:00",
+      "pageHash": "12fda192995c83b055169b1a13cc99a361bda7bc055c4e29b613aa2dcb9bdc8d",
+      "sourceIngredientCount": 9,
+      "normalisedIngredientCount": 9,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 360.0,
+        "p": 33.0,
+        "c": 32.0,
+        "f": 10.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-creamy-lemon-garlic-chicken-bowls-high-protein-low-calorie-dinner",
+      "title": "Creamy Lemon Garlic Chicken Bowls",
+      "source": "https://eliyaeats.com/creamy-lemon-garlic-chicken-bowls-high-protein-low-calorie-dinner/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:19.787684+00:00",
+      "pageHash": "a9fd49dfc7a6b8dc257102d4e4ed03f93868d6cc1b92cc89f36416486e1fbc03",
+      "sourceIngredientCount": 19,
+      "normalisedIngredientCount": 19,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 470.0,
+        "p": 41.0,
+        "c": 31.0,
+        "f": 19.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-double-bondi-burger-high-protein-low-calorie-fakeaway",
+      "title": "Double Bondi Burger- high protein, low calorie fakeaway",
+      "source": "https://eliyaeats.com/double-bondi-burger-high-protein-low-calorie-fakeaway/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:19.986519+00:00",
+      "pageHash": "dae91d8905feb84edb8cef7f155399760c9abf3e1ae0c296c109e2f992c3c7a3",
+      "sourceIngredientCount": 20,
+      "normalisedIngredientCount": 20,
+      "sourceYield": "2",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 425.0,
+        "p": 40.0,
+        "c": 32.0,
+        "f": 15.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-double-chocolate-baked-protein-pancake-bowls-great-for-meal-prep-and-no-banana-needed",
+      "title": "Double Chocolate Baked Protein Pancake Bowls- great for meal prep and no banana needed!",
+      "source": "https://eliyaeats.com/double-chocolate-baked-protein-pancake-bowls-great-for-meal-prep-and-no-banana-needed/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:29.103732+00:00",
+      "pageHash": "e03b88ea7cec0086cc5b68d8d24e2ecacaa174583a3b228f6b618800e3ef5286",
+      "sourceIngredientCount": 12,
+      "normalisedIngredientCount": 12,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 390.0,
+        "p": 33.0,
+        "c": 36.0,
+        "f": 14.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-easy-pistachio-protein-balls-10g-protein-per-ball",
+      "title": "Easy Pistachio Protein Balls (10g protein per ball!)",
+      "source": "https://eliyaeats.com/easy-pistachio-protein-balls-10g-protein-per-ball/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:29.062815+00:00",
+      "pageHash": "75cd336d53c633b9cf622a4e437c13ca8bd7d88651cc21d1cc4dcebb2830aee0",
+      "sourceIngredientCount": 7,
+      "normalisedIngredientCount": 7,
+      "sourceYield": "12",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 155.0,
+        "p": 10.0,
+        "c": 7.0,
+        "f": 9.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-healthy-buldak-carbonara-recipe-10-minutes-high-protein",
+      "title": "Healthy Buldak Carbonara Recipe (10 minutes & high protein)",
+      "source": "https://eliyaeats.com/healthy-buldak-carbonara-recipe-10-minutes-high-protein/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:20.631532+00:00",
+      "pageHash": "fbf7373c6c2032bbd85cebf62491e7f8a37a94652b6f67df23a6051bbe1d320c",
+      "sourceIngredientCount": 13,
+      "normalisedIngredientCount": 13,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 460.0,
+        "p": 19.0,
+        "c": 50.0,
+        "f": 19.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-healthy-chicken-caesar-crispy-pasta-salad-high-protein-air-fryer-recipe",
+      "title": "Healthy Chicken Caesar Crispy Pasta Salad",
+      "source": "https://eliyaeats.com/healthy-chicken-caesar-crispy-pasta-salad-high-protein-air-fryer-recipe/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:21.164230+00:00",
+      "pageHash": "b34995cbb7996049d7d76e5f8540c14a6ba0606443203782d11459cabd91e94c",
+      "sourceIngredientCount": 22,
+      "normalisedIngredientCount": 22,
+      "sourceYield": "5",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 435.0,
+        "p": 39.0,
+        "c": 42.0,
+        "f": 12.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-healthy-double-chocolate-zucchini-muffins-high-protein-low-calorie-easy-recipe",
+      "title": "Healthy Double Chocolate Zucchini Muffins (high protein + low calorie easy recipe)",
+      "source": "https://eliyaeats.com/healthy-double-chocolate-zucchini-muffins-high-protein-low-calorie-easy-recipe/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:28.931110+00:00",
+      "pageHash": "5c78bf16e406407b66bde4c720eff767f2efbfc3153e2c5804366b98210bdec7",
+      "sourceIngredientCount": 13,
+      "normalisedIngredientCount": 14,
+      "sourceYield": "8",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 185.0,
+        "p": 11.0,
+        "c": 19.0,
+        "f": 6.5,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-healthy-mcchicken-recipe-over-30g-protein-mcdonalds-copycat",
+      "title": "Healthy McChicken Recipe- Over 30g Protein & McDonald's Copycat",
+      "source": "https://eliyaeats.com/healthy-mcchicken-recipe-over-30g-protein-mcdonalds-copycat/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:19.946944+00:00",
+      "pageHash": "38a561483ca19ae9874ff25ed476126e936d3d80ba08076470d5adcdef88bdc7",
+      "sourceIngredientCount": 23,
+      "normalisedIngredientCount": 23,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 340.0,
+        "p": 33.0,
+        "c": 29.0,
+        "f": 9.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-healthy-mcdonalds-double-cheeseburger-fries-fakeaway-better-than-takeout",
+      "title": "Healthy McDonald’s Double Cheeseburger & Fries Fakeaway (Better Than Takeout!)",
+      "source": "https://eliyaeats.com/healthy-mcdonalds-double-cheeseburger-fries-fakeaway-better-than-takeout/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:29.264745+00:00",
+      "pageHash": "d96acad1d9da18e4b22762e90ea417c2e72b7814e68169c0f65542c7a1bce6df",
+      "sourceIngredientCount": 12,
+      "normalisedIngredientCount": 12,
+      "sourceYield": "2",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 605.0,
+        "p": 40.0,
+        "c": 69.0,
+        "f": 19.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-healthy-miso-chicken-noodle-bowls-easy-meal-prep",
+      "title": "Miso Chicken Vermicelli Noodle Bowls",
+      "source": "https://eliyaeats.com/healthy-miso-chicken-noodle-bowls-easy-meal-prep/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:29.710424+00:00",
+      "pageHash": "b55f74f2266f1aaa198b1292f5d1527aa81bb5468f1ae486a0b87393860f37e0",
+      "sourceIngredientCount": 25,
+      "normalisedIngredientCount": 25,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 450.0,
+        "p": 32.0,
+        "c": 48.0,
+        "f": 10.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-healthy-pumpkin-cheesecake-muffins-easy-high-protein-fall-treat",
+      "title": "Healthy Pumpkin Cheesecake Muffins (Easy + High Protein Fall Treat)",
+      "source": "https://eliyaeats.com/healthy-pumpkin-cheesecake-muffins-easy-high-protein-fall-treat/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:28.380781+00:00",
+      "pageHash": "284238efaafd26a8e9ae1eaa974cdda07d9eb7a05650d183b6bb4d857b39eb19",
+      "sourceIngredientCount": 16,
+      "normalisedIngredientCount": 16,
+      "sourceYield": "8",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 150.0,
+        "p": 10.0,
+        "c": 18.0,
+        "f": 4.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-healthy-satay-chicken-noodle-bowls-easy-high-protein-meal-prep",
+      "title": "Healthy Satay Chicken Noodle Bowls- Easy & High Protein Meal Prep",
+      "source": "https://eliyaeats.com/healthy-satay-chicken-noodle-bowls-easy-high-protein-meal-prep/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:30.228450+00:00",
+      "pageHash": "eb9694b914d6a2337d191f257e95e1763100e49e07d8b50ea9a11ccba8dec8c3",
+      "sourceIngredientCount": 25,
+      "normalisedIngredientCount": 25,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 460.0,
+        "p": 35.0,
+        "c": 42.0,
+        "f": 15.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-high-protein-baked-feta-pasta-with-hidden-veggies-creamy-easy-healthy",
+      "title": "High Protein Baked Feta Pasta with Hidden Veggies (Creamy, Easy & Healthy)",
+      "source": "https://eliyaeats.com/high-protein-baked-feta-pasta-with-hidden-veggies-creamy-easy-healthy/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:28.091089+00:00",
+      "pageHash": "eb2934e94c18e535344f43d3b88df366a5b8616aac8f2c35733415ece1d427bd",
+      "sourceIngredientCount": 13,
+      "normalisedIngredientCount": 13,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 470.0,
+        "p": 28.0,
+        "c": 64.0,
+        "f": 12.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-high-protein-cheese-and-bacon-rolls-a-bakers-delight-copycat",
+      "title": "High Protein Cheese and Bacon Rolls – A Baker's Delight Copycat",
+      "source": "https://eliyaeats.com/high-protein-cheese-and-bacon-rolls-a-bakers-delight-copycat/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:39.392517+00:00",
+      "pageHash": "708deaeb13e023edb0ade35d9069c75e1188da0b4630c8b4fbef072c7ea8f2dd",
+      "sourceIngredientCount": 6,
+      "normalisedIngredientCount": 5,
+      "sourceYield": "6",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 235.0,
+        "p": 16.0,
+        "c": 35.0,
+        "f": 3.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "Uses the source self-raising-flour option, so its alternative extra baking powder is omitted."
+    },
+    {
+      "id": "source-eliya-high-protein-cheesy-egg-bagels-easy-meal-prep-breakfast-lunch",
+      "title": "High Protein Cheesy Egg Bagels (Easy Meal Prep Breakfast & Lunch)",
+      "source": "https://eliyaeats.com/high-protein-cheesy-egg-bagels-easy-meal-prep-breakfast-lunch/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:22.659141+00:00",
+      "pageHash": "d21af92f3c1599be07a43e871efa631df7d56e6ce6133ee5ad5427072f88772e",
+      "sourceIngredientCount": 10,
+      "normalisedIngredientCount": 10,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 420.0,
+        "p": 31.0,
+        "c": 30.0,
+        "f": 17.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-high-protein-cottage-pie-bowls-single-serve-meal-prep",
+      "title": "High Protein Cottage Pie Bowls",
+      "source": "https://eliyaeats.com/high-protein-cottage-pie-bowls-single-serve-meal-prep/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:19.736580+00:00",
+      "pageHash": "b6c388aa0f85a99c996c5f19457961991b8349ddb55fd7b06c9e7e603b568cae",
+      "sourceIngredientCount": 22,
+      "normalisedIngredientCount": 22,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 435.0,
+        "p": 40.0,
+        "c": 31.0,
+        "f": 17.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-high-protein-single-serve-lasagna-easy-meal-prep-recipe",
+      "title": "High Protein Single Serve Lasagna",
+      "source": "https://eliyaeats.com/high-protein-single-serve-lasagna-easy-meal-prep-recipe/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:19.438266+00:00",
+      "pageHash": "3bda174c3ec9da25c358a405932e67cb6c7c77b801e5ea100d5c7ec8586d6896",
+      "sourceIngredientCount": 23,
+      "normalisedIngredientCount": 23,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 630.0,
+        "p": 56.0,
+        "c": 56.0,
+        "f": 19.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-honey-soy-chicken-bakes-high-protein-meal-prep-dinner",
+      "title": "Honey Soy Chicken Bakes",
+      "source": "https://eliyaeats.com/honey-soy-chicken-bakes-high-protein-meal-prep-dinner/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:19.762265+00:00",
+      "pageHash": "fa210ac9d59cbc793d0a85cac2757e2e653ba1e05ba577ef7766c6af4b954dd6",
+      "sourceIngredientCount": 15,
+      "normalisedIngredientCount": 15,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 430.0,
+        "p": 38.0,
+        "c": 53.0,
+        "f": 5.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "Source method states rice, stock and vegetables per individual bowl; quantities combined for four bowls. The listed chicken and marinade are already batch quantities."
+    },
+    {
+      "id": "source-eliya-honey-sriracha-sausage-egg-muffins-high-protein-meal-prep-breakfast",
+      "title": "Honey Sriracha Sausage & Egg Muffins",
+      "source": "https://eliyaeats.com/honey-sriracha-sausage-egg-muffins-high-protein-meal-prep-breakfast/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:21.365134+00:00",
+      "pageHash": "ca25387e6f75ccb796ef12c9e05f0f02649872f0f589216ff197543f1ce7d5e6",
+      "sourceIngredientCount": 12,
+      "normalisedIngredientCount": 12,
+      "sourceYield": "6",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 430.0,
+        "p": 37.0,
+        "c": 32.0,
+        "f": 15.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-laksa-soup-dumplings-recipe-easy-high-protein-freezer-friendly-recipe",
+      "title": "Laksa Soup Dumplings",
+      "source": "https://eliyaeats.com/laksa-soup-dumplings-recipe-easy-high-protein-freezer-friendly-recipe/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:28.361526+00:00",
+      "pageHash": "47b882d10232ca3c926d2739dc7b38887e534771cc4846f8aecc81c0eabba427",
+      "sourceIngredientCount": 23,
+      "normalisedIngredientCount": 25,
+      "sourceYield": "70",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 38.0,
+        "p": 2.4,
+        "c": 3.0,
+        "f": 1.0,
+        "servingText": "1 dumpling"
+      },
+      "normalisationNote": "Uses source chicken-stock alternative and the source seventy-dumpling yield; water for blooming gelatine is stated in the method."
+    },
+    {
+      "id": "source-eliya-lemon-poppy-seed-protein-pancake-bowls-healthy-easy-meal-prep",
+      "title": "Lemon Poppy Seed Protein Pancake Bowls (healthy + easy meal prep)",
+      "source": "https://eliyaeats.com/lemon-poppy-seed-protein-pancake-bowls-healthy-easy-meal-prep/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:22.603884+00:00",
+      "pageHash": "b54f0618818ee921d044628b208bd5923804714ea9d6451d3d532d762b72ae01",
+      "sourceIngredientCount": 12,
+      "normalisedIngredientCount": 12,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 370.0,
+        "p": 33.0,
+        "c": 32.0,
+        "f": 11.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-lighter-creamy-chicken-funghi-with-low-calorie-mash-high-protein",
+      "title": "Creamy Chicken Funghi with Low Calorie Mash",
+      "source": "https://eliyaeats.com/lighter-creamy-chicken-funghi-with-low-calorie-mash-high-protein/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:48:19.021971+00:00",
+      "pageHash": "9d4d6361f65ece2b8b17e123a3bba049310539bdc387e9349b0619de70ebecc1",
+      "sourceIngredientCount": 23,
+      "normalisedIngredientCount": 23,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 555.0,
+        "p": 44.0,
+        "c": 49.0,
+        "f": 20.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-mcdonalds-copycat-chicken-nuggets-fries-in-the-airfryer-macro-friendly",
+      "title": "McDonalds Copycat Chicken Nuggets & Fries (In the Airfryer + Macro-Friendly)",
+      "source": "https://eliyaeats.com/mcdonalds-copycat-chicken-nuggets-fries-in-the-airfryer-macro-friendly/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:20.869956+00:00",
+      "pageHash": "81d58bfe171551c635c0c7f8573f0347de7e3b6a7cbd1f828d079796461678e8",
+      "sourceIngredientCount": 22,
+      "normalisedIngredientCount": 23,
+      "sourceYield": "2",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 490.0,
+        "p": 49.0,
+        "c": 62.0,
+        "f": 7.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "The source method specifies half an egg for the coating although it is omitted from the ingredient card; included from that explicit method instruction."
+    },
+    {
+      "id": "source-eliya-protein-cinnamon-roll-cheesecake-bars",
+      "title": "Protein Cinnamon Roll Cheesecake Bars",
+      "source": "https://eliyaeats.com/protein-cinnamon-roll-cheesecake-bars/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:22.063931+00:00",
+      "pageHash": "5cbbd0401349095f2af78303f81ae2ac7a1256faee2551da026197822fdde11b",
+      "sourceIngredientCount": 15,
+      "normalisedIngredientCount": 15,
+      "sourceYield": "12",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 160.0,
+        "p": 9.0,
+        "c": 10.0,
+        "f": 9.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-sticky-date-protein-pancake-bowls-healthy-easy-meal-prep",
+      "title": "Sticky Date Protein Pancake Bowl",
+      "source": "https://eliyaeats.com/sticky-date-protein-pancake-bowls-healthy-easy-meal-prep/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:21.717116+00:00",
+      "pageHash": "e2ba0b40e03fff0dde76451e505a600472d2eb07741134cf72583e712db29ec9",
+      "sourceIngredientCount": 15,
+      "normalisedIngredientCount": 15,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 420.0,
+        "p": 33.0,
+        "c": 43.0,
+        "f": 18.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-teriyaki-chicken-noodle-bowls-easy-high-protein-meal-prep",
+      "title": "Teriyaki Chicken Noodle Bowls- easy & high protein meal prep",
+      "source": "https://eliyaeats.com/teriyaki-chicken-noodle-bowls-easy-high-protein-meal-prep/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:21.254841+00:00",
+      "pageHash": "5a8f9d6ade30a5d1339fb44b9b59443800b6b346d12d3294cc638b006d6a5c24",
+      "sourceIngredientCount": 25,
+      "normalisedIngredientCount": 25,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 475.0,
+        "p": 38.0,
+        "c": 52.0,
+        "f": 10.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-the-best-fudgy-zucchini-protein-brownies",
+      "title": "Fudgy Zucchini Protein Brownies",
+      "source": "https://eliyaeats.com/the-best-fudgy-zucchini-protein-brownies/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:24.037949+00:00",
+      "pageHash": "880908e42065c6519c077214c4266a347f4483326673d7a6deb96411387ddb86",
+      "sourceIngredientCount": 15,
+      "normalisedIngredientCount": 15,
+      "sourceYield": "16",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 75.0,
+        "p": 5.0,
+        "c": 7.0,
+        "f": 3.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-the-best-high-protein-chicken-noodle-soup-healthy-cozy-easy",
+      "title": "High Protein Chicken Noodle Soup",
+      "source": "https://eliyaeats.com/the-best-high-protein-chicken-noodle-soup-healthy-cozy-easy/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:22.586938+00:00",
+      "pageHash": "68e2c60feadba41eaee6dc468db7cba432b3067f26725008887c6bdfb5fedef8",
+      "sourceIngredientCount": 21,
+      "normalisedIngredientCount": 22,
+      "sourceYield": "6",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 320.0,
+        "p": 29.0,
+        "c": 32.0,
+        "f": 8.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-eliya-tiramisu-protein-truffles-no-bake-high-protein-insanely-good",
+      "title": "Tiramisu Protein Truffles",
+      "source": "https://eliyaeats.com/tiramisu-protein-truffles-no-bake-high-protein-insanely-good/",
+      "publisher": "Eliya Eats",
+      "checkedAt": "2027-01-02T01:49:21.820673+00:00",
+      "pageHash": "31f8dab3675289a265574ed3707daa9701aa336fe20cbe4e5ca64ff6000cd583",
+      "sourceIngredientCount": 9,
+      "normalisedIngredientCount": 10,
+      "sourceYield": "10",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 145.0,
+        "p": 9.0,
+        "c": 14.0,
+        "f": 5.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-blueberry-mug-muffin",
+      "title": "blueberry mug muffin",
+      "source": "https://www.budgetbytes.com/blueberry-mug-muffin/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:32.862740+00:00",
+      "pageHash": "27144271cca3d8752ca6671911009c9e58a82b229233a4f1ca160f342291bd4b",
+      "sourceIngredientCount": 8,
+      "normalisedIngredientCount": 8,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 248.9,
+        "p": 4.4,
+        "c": 42.3,
+        "f": 7.2,
+        "servingText": "1 Serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-chicken-broccoli-casserole",
+      "title": "Chicken Broccoli Casserole",
+      "source": "https://www.budgetbytes.com/chicken-broccoli-casserole/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.952897+00:00",
+      "pageHash": "727b82fec4c5e7ad76888a0f9e9048b2a772e4aff404667682e807d531932404",
+      "sourceIngredientCount": 13,
+      "normalisedIngredientCount": 13,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 610.0,
+        "p": 43.0,
+        "c": 52.0,
+        "f": 25.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-chicken-piccata-meatballs-and-orzo-skillet",
+      "title": "Chicken Piccata Meatballs and Orzo",
+      "source": "https://www.budgetbytes.com/chicken-piccata-meatballs-and-orzo-skillet/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.753256+00:00",
+      "pageHash": "4fe897100a280b459961bb5d5ac30a2a4a9fe24b9c3cf5f236ed272dd2024b4b",
+      "sourceIngredientCount": 21,
+      "normalisedIngredientCount": 21,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 460.0,
+        "p": 31.0,
+        "c": 39.0,
+        "f": 20.0,
+        "servingText": "1 serving (¼ skillet, about 5-6 meatballs)"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-chocolate-coffee-breakfast-smoothie",
+      "title": "Chocolate Coffee Breakfast Smoothie",
+      "source": "https://www.budgetbytes.com/chocolate-coffee-breakfast-smoothie/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:33.995380+00:00",
+      "pageHash": "3bb7c88cf6600c38650fc2290b52ccf949eb3fd2575e56b74293937cf7a62a10",
+      "sourceIngredientCount": 6,
+      "normalisedIngredientCount": 6,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 258.0,
+        "p": 11.0,
+        "c": 38.0,
+        "f": 9.0,
+        "servingText": "1 smoothie"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-cilantro-lime-rice",
+      "title": "Cilantro Lime Rice",
+      "source": "https://www.budgetbytes.com/cilantro-lime-rice/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:53:25.133475+00:00",
+      "pageHash": "d63bdcd849300862b532f44489e65f8c0525dbd51209394566f15ae9a61083d7",
+      "sourceIngredientCount": 5,
+      "normalisedIngredientCount": 6,
+      "sourceYield": "6",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 275.0,
+        "p": 5.0,
+        "c": 50.0,
+        "f": 5.0,
+        "servingText": "1 Cup"
+      },
+      "normalisationNote": "The method explicitly specifies one cup chopped coriander, three tablespoons juice and half a teaspoon zest."
+    },
+    {
+      "id": "source-budgetbytes-cottage-cheese-eggs",
+      "title": "Cottage Cheese Eggs",
+      "source": "https://www.budgetbytes.com/cottage-cheese-eggs/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:33.944578+00:00",
+      "pageHash": "a48cbe7da3bd28d6c02ec7c3d06b05f828d98c11666c5df508dd52ecb565bdbf",
+      "sourceIngredientCount": 4,
+      "normalisedIngredientCount": 4,
+      "sourceYield": "2",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 172.0,
+        "p": 11.0,
+        "c": 1.0,
+        "f": 13.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-creamy-chicken-fajita-pasta",
+      "title": "Creamy Chicken Fajita Pasta",
+      "source": "https://www.budgetbytes.com/creamy-chicken-fajita-pasta/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:41.800885+00:00",
+      "pageHash": "a6c8f4fcf2b64e4c5749f24d31be8d83190b22a218ca576b779ba07642d846bf",
+      "sourceIngredientCount": 16,
+      "normalisedIngredientCount": 16,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 490.0,
+        "p": 29.0,
+        "c": 55.0,
+        "f": 17.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-creamy-garlic-chicken",
+      "title": "Creamy Garlic Chicken Recipe",
+      "source": "https://www.budgetbytes.com/creamy-garlic-chicken/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.224274+00:00",
+      "pageHash": "b4a82e46ae9db88fa4bf5ffe1eda01fd8afc97c2955a930d65e5ba4a8fc5a263",
+      "sourceIngredientCount": 12,
+      "normalisedIngredientCount": 12,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 518.0,
+        "p": 34.0,
+        "c": 9.0,
+        "f": 38.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-creamy-tuna-pasta-with-peas-and-parmesan",
+      "title": "Creamy Tuna Pasta with Peas",
+      "source": "https://www.budgetbytes.com/creamy-tuna-pasta-with-peas-and-parmesan/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.805609+00:00",
+      "pageHash": "d908602ff318fcb3146113a6584f7bd3630d280d37f0548fbe3cd49772ed1bd9",
+      "sourceIngredientCount": 7,
+      "normalisedIngredientCount": 7,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 491.83,
+        "p": 31.4,
+        "c": 51.8,
+        "f": 16.65,
+        "servingText": "2 Cups"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-easy-chocolate-pudding",
+      "title": "Easy Chocolate Pudding",
+      "source": "https://www.budgetbytes.com/easy-chocolate-pudding/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:33.278437+00:00",
+      "pageHash": "dd01a45d52267f3d1ec9b20baa406202dd1d4a4db1fd80eb3a2fbb752d5c2302",
+      "sourceIngredientCount": 5,
+      "normalisedIngredientCount": 5,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 297.0,
+        "p": 5.0,
+        "c": 40.0,
+        "f": 15.0,
+        "servingText": "0.5 cup"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-easy-sesame-chicken",
+      "title": "Easy Sesame Chicken",
+      "source": "https://www.budgetbytes.com/easy-sesame-chicken/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.444748+00:00",
+      "pageHash": "88bfcb4ca67a34d740628c06e6208c4f0b2bbfb31c6914f889566357f7ed0d8d",
+      "sourceIngredientCount": 16,
+      "normalisedIngredientCount": 16,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 530.0,
+        "p": 30.0,
+        "c": 60.0,
+        "f": 18.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-easy-teriyaki-chicken",
+      "title": "Easy Teriyaki Chicken",
+      "source": "https://www.budgetbytes.com/easy-teriyaki-chicken/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.474878+00:00",
+      "pageHash": "9b0326d85f73c6acfba062ef8c819511a934eee47898c72d9442117a0bddd66d",
+      "sourceIngredientCount": 7,
+      "normalisedIngredientCount": 7,
+      "sourceYield": "5",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 274.0,
+        "p": 32.0,
+        "c": 8.0,
+        "f": 12.0,
+        "servingText": "1 thigh"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-marry-me-chicken-pasta",
+      "title": "Marry Me Chicken Pasta",
+      "source": "https://www.budgetbytes.com/marry-me-chicken-pasta/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.521969+00:00",
+      "pageHash": "d9571935967a8c109ec06e8a317e217b26d7ad90fc3b4ec7468dc47d5e0643c0",
+      "sourceIngredientCount": 14,
+      "normalisedIngredientCount": 14,
+      "sourceYield": "6",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 415.0,
+        "p": 27.0,
+        "c": 39.0,
+        "f": 17.0,
+        "servingText": "1 serving (1.33 cup)"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-muesli-cold-oats",
+      "title": "Muesli",
+      "source": "https://www.budgetbytes.com/muesli-cold-oats/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:34.200887+00:00",
+      "pageHash": "3aaf48d61bd707ab0e45ad3fd1afb263e9d6391acb62629dd9008046f28e7c20",
+      "sourceIngredientCount": 6,
+      "normalisedIngredientCount": 6,
+      "sourceYield": "8",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 222.0,
+        "p": 6.0,
+        "c": 32.0,
+        "f": 9.0,
+        "servingText": "1 Serving"
+      },
+      "normalisationNote": "Dry muesli only. The milk mentioned for serving is additional and not included in the source dry-mixture nutrition."
+    },
+    {
+      "id": "source-budgetbytes-no-bake-pretzel-peanut-butter-bars",
+      "title": "No Bake Pretzel Peanut Butter Bars",
+      "source": "https://www.budgetbytes.com/no-bake-pretzel-peanut-butter-bars/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:33.474192+00:00",
+      "pageHash": "a2fa8e9c69a1cc2069969741b4a06251ec4ec937aa9f585f1a913592cf77450c",
+      "sourceIngredientCount": 6,
+      "normalisedIngredientCount": 7,
+      "sourceYield": "25",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 187.94,
+        "p": 3.82,
+        "c": 17.3,
+        "f": 12.94,
+        "servingText": "1 square"
+      },
+      "normalisationNote": "Source topping uses two extra tablespoons peanut butter in addition to the cup in the base."
+    },
+    {
+      "id": "source-budgetbytes-no-bake-strawberry-cheesecake-for-two",
+      "title": "No Bake Strawberry Cheesecake for Two",
+      "source": "https://www.budgetbytes.com/no-bake-strawberry-cheesecake-for-two/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:33.634092+00:00",
+      "pageHash": "47623d0f719bcdad6e4780937b2f3f99f33d7109a3c7663ed35a063d1fa23ee9",
+      "sourceIngredientCount": 10,
+      "normalisedIngredientCount": 10,
+      "sourceYield": "2",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 726.55,
+        "p": 5.8,
+        "c": 63.7,
+        "f": 49.35,
+        "servingText": "1 jar"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-one-pot-chicken-and-rice",
+      "title": "One Pot Chicken and Rice",
+      "source": "https://www.budgetbytes.com/one-pot-chicken-and-rice/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.716931+00:00",
+      "pageHash": "c34ccb2b047dddd8e63a7dc337140d4e9c22aa4ef712a38bb470a72d2d0cfcd4",
+      "sourceIngredientCount": 13,
+      "normalisedIngredientCount": 13,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 421.0,
+        "p": 31.0,
+        "c": 42.0,
+        "f": 13.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-one-pot-creamy-cajun-chicken-pasta",
+      "title": "One Pot Cajun Chicken Pasta",
+      "source": "https://www.budgetbytes.com/one-pot-creamy-cajun-chicken-pasta/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.191827+00:00",
+      "pageHash": "8b03780690ea1da4dc34df5c0b54693b374380cdcfcf5898c411f2be1c3c9fcd",
+      "sourceIngredientCount": 17,
+      "normalisedIngredientCount": 17,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 498.0,
+        "p": 35.0,
+        "c": 53.0,
+        "f": 16.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-one-pot-creamy-pesto-chicken-pasta",
+      "title": "One Pot Creamy Pesto Chicken Pasta",
+      "source": "https://www.budgetbytes.com/one-pot-creamy-pesto-chicken-pasta/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.142270+00:00",
+      "pageHash": "acbe7082be35503927f83adb6ffc8efcd5953ef0334d78e673d2e655350f43bc",
+      "sourceIngredientCount": 13,
+      "normalisedIngredientCount": 13,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 748.68,
+        "p": 41.75,
+        "c": 52.55,
+        "f": 41.53,
+        "servingText": "1 Serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-overnight-oats-base-recipe-plus-variations",
+      "title": "Overnight Oats (Base Recipe plus Variations)",
+      "source": "https://www.budgetbytes.com/overnight-oats-base-recipe-plus-variations/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:43.035039+00:00",
+      "pageHash": "9b2b299fcac88a1952156b8c3da9d05c9aec56586a79a45b52a86c988f29059d",
+      "sourceIngredientCount": 18,
+      "normalisedIngredientCount": 6,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 302.0,
+        "p": 10.0,
+        "c": 48.0,
+        "f": 8.0,
+        "servingText": "1 8 oz jar (base recipe only)"
+      },
+      "normalisationNote": "The source nutrition explicitly applies to the base only. Its three alternative topping combinations are not combined into this recipe."
+    },
+    {
+      "id": "source-budgetbytes-peanut-butter-banana-smoothie",
+      "title": "Peanut Butter Banana Smoothie",
+      "source": "https://www.budgetbytes.com/peanut-butter-banana-smoothie/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:34.316458+00:00",
+      "pageHash": "eaeaf901c4a7571c3b68097092a3a91e0f8b1ebabf57d6468239a769353d9b0f",
+      "sourceIngredientCount": 5,
+      "normalisedIngredientCount": 5,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 461.0,
+        "p": 16.0,
+        "c": 49.0,
+        "f": 25.0,
+        "servingText": "1 smoothie"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-poor-mans-burrito-bowls",
+      "title": "Poor Man's Burrito Bowls",
+      "source": "https://www.budgetbytes.com/poor-mans-burrito-bowls/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:49:42.989547+00:00",
+      "pageHash": "de9ee7f2e5ed46d8f560166726ee6f578b93d7628ac68f7d411981433c26aaac",
+      "sourceIngredientCount": 9,
+      "normalisedIngredientCount": 9,
+      "sourceYield": "6",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 521.75,
+        "p": 20.32,
+        "c": 85.28,
+        "f": 10.32,
+        "servingText": "1 Serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-budgetbytes-strawberry-cheesecake-smoothie",
+      "title": "Strawberry Cheesecake Smoothie Recipe",
+      "source": "https://www.budgetbytes.com/strawberry-cheesecake-smoothie/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:33.700901+00:00",
+      "pageHash": "ed6ea64dcfd624d122fedabb1ae0b4baf9c3ebfedfc57274aebd9e620e02aef2",
+      "sourceIngredientCount": 10,
+      "normalisedIngredientCount": 9,
+      "sourceYield": "2",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 415.0,
+        "p": 10.0,
+        "c": 36.0,
+        "f": 27.0,
+        "servingText": "1 serving"
+      },
+      "normalisationNote": "The whipped-cream component reference is not an extra ingredient: its cream, sugar and vanilla are already separately listed."
+    },
+    {
+      "id": "source-budgetbytes-the-one-chocolate-mug-cake",
+      "title": "Chocolate Mug Cake",
+      "source": "https://www.budgetbytes.com/the-one-chocolate-mug-cake/",
+      "publisher": "Budget Bytes",
+      "checkedAt": "2027-01-02T01:50:33.794288+00:00",
+      "pageHash": "270c0e593e22dbe3b4a6f8108f05997d86e3041ca6c2318f43ed5ab0d8655a94",
+      "sourceIngredientCount": 8,
+      "normalisedIngredientCount": 8,
+      "sourceYield": "1",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 335.0,
+        "p": 7.0,
+        "c": 28.0,
+        "f": 24.0,
+        "servingText": "1 Serving"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-3-ingredient-almond-butter-cookies",
+      "title": "Almond Butter Cookies",
+      "source": "https://www.skinnytaste.com/3-ingredient-almond-butter-cookies/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.741906+00:00",
+      "pageHash": "3c640b5a869aac6de8d82786e01243a3c556ea91e9d6449535885df6ff5bbcd7",
+      "sourceIngredientCount": 3,
+      "normalisedIngredientCount": 3,
+      "sourceYield": "22",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 63.0,
+        "p": 3.0,
+        "c": 7.0,
+        "f": 6.0,
+        "servingText": "1 cookie"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-avocado-cottage-cheese-dip",
+      "title": "Whipped Avocado Cottage Cheese Dip",
+      "source": "https://www.skinnytaste.com/avocado-cottage-cheese-dip/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:30.346552+00:00",
+      "pageHash": "de3a9f942dc4166f6a2d05f2213ab82c26d8afaac5843cd5c31f3848f33dfce9",
+      "sourceIngredientCount": 9,
+      "normalisedIngredientCount": 9,
+      "sourceYield": "3",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 148.0,
+        "p": 8.0,
+        "c": 9.5,
+        "f": 10.0,
+        "servingText": "1 /2 cup"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-bananas-fosters-topped-overnight-french",
+      "title": "Bananas Fosters French Toast",
+      "source": "https://www.skinnytaste.com/bananas-fosters-topped-overnight-french/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.713221+00:00",
+      "pageHash": "d96f23c54d881035a8b232de35602202c4fa544108094d6f62d7b00260a18511",
+      "sourceIngredientCount": 15,
+      "normalisedIngredientCount": 15,
+      "sourceYield": "8",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 252.0,
+        "p": 11.0,
+        "c": 52.0,
+        "f": 8.0,
+        "servingText": "1 slice with bananas"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-beet-hummus",
+      "title": "Beet Hummus",
+      "source": "https://www.skinnytaste.com/beet-hummus/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:30.565174+00:00",
+      "pageHash": "1e8734cca9030b29acce042e64cf744c5a0c685d24e573cb34e6d024d22d536f",
+      "sourceIngredientCount": 13,
+      "normalisedIngredientCount": 13,
+      "sourceYield": "6",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 206.5,
+        "p": 7.0,
+        "c": 20.0,
+        "f": 12.0,
+        "servingText": "1 /3 cup"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-buffalo-chicken-rice-bowls",
+      "title": "Buffalo Chicken Rice Bowls",
+      "source": "https://www.skinnytaste.com/buffalo-chicken-rice-bowls/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:49:43.293058+00:00",
+      "pageHash": "61a2dab71f76962dcc04bfe200a6949c3d7a4f5117b8e3fdf62812fb4ada215e",
+      "sourceIngredientCount": 11,
+      "normalisedIngredientCount": 11,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 485.0,
+        "p": 49.5,
+        "c": 47.5,
+        "f": 9.5,
+        "servingText": "1 bowl"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-carrot-hummus",
+      "title": "Roasted Carrot Hummus",
+      "source": "https://www.skinnytaste.com/carrot-hummus/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:30.611914+00:00",
+      "pageHash": "c2ef66d37677df54f785226d189ce3c880012cb8b8d0875635b41ee0e0d53523",
+      "sourceIngredientCount": 9,
+      "normalisedIngredientCount": 9,
+      "sourceYield": "6",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 88.5,
+        "p": 4.0,
+        "c": 13.5,
+        "f": 2.5,
+        "servingText": "1 /4 cup"
+      },
+      "normalisationNote": "Source states one fifteen-ounce can; shopping uses a drained-weight estimate."
+    },
+    {
+      "id": "source-skinnytaste-cheesecake-brownies",
+      "title": "Flourless Cheesecake Brownies",
+      "source": "https://www.skinnytaste.com/cheesecake-brownies/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.800782+00:00",
+      "pageHash": "9835a97d9bc87a9062857c780e3217c6431fe4d94f174a7ac0e53a255cabc169",
+      "sourceIngredientCount": 12,
+      "normalisedIngredientCount": 12,
+      "sourceYield": "12",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 182.0,
+        "p": 4.0,
+        "c": 21.0,
+        "f": 10.0,
+        "servingText": "1 brownie"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-chocolate-brownie-date-balls",
+      "title": "Chocolate Brownie Date Balls",
+      "source": "https://www.skinnytaste.com/chocolate-brownie-date-balls/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.051525+00:00",
+      "pageHash": "a86443eaa2d1c519194f8a1e31adf7236e7b07b764966a3d59a0ee73b5ec892a",
+      "sourceIngredientCount": 6,
+      "normalisedIngredientCount": 6,
+      "sourceYield": "8",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 153.0,
+        "p": 2.5,
+        "c": 26.0,
+        "f": 6.5,
+        "servingText": "1 ball"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-chocolate-chip-clouds",
+      "title": "Chocolate Chip Cloud Cookies",
+      "source": "https://www.skinnytaste.com/chocolate-chip-clouds/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.934795+00:00",
+      "pageHash": "c9f42caf9f82eb128ce7c4361468723cbc0d0bc4ba335cf20d5ea2a155bc4b51",
+      "sourceIngredientCount": 6,
+      "normalisedIngredientCount": 6,
+      "sourceYield": "30",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 54.0,
+        "p": 0.5,
+        "c": 8.5,
+        "f": 2.5,
+        "servingText": "1 cookie"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-chocolate-covered-stuffed-dates",
+      "title": "Chocolate Covered Stuffed Dates",
+      "source": "https://www.skinnytaste.com/chocolate-covered-stuffed-dates/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:30.832234+00:00",
+      "pageHash": "f5ba9b38cc497c0577d753b7193100301a7527c97efc154f1123d52d7dc2b6b2",
+      "sourceIngredientCount": 4,
+      "normalisedIngredientCount": 4,
+      "sourceYield": "6",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 171.5,
+        "p": 2.5,
+        "c": 22.5,
+        "f": 8.5,
+        "servingText": "1 date"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-chocolate-zucchini-bread",
+      "title": "Chocolate Zucchini Bread",
+      "source": "https://www.skinnytaste.com/chocolate-zucchini-bread/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.082886+00:00",
+      "pageHash": "f546f40c1ebe44e35a87392ebb0fdc3f66ef925af383613c4512dc0f7235dd46",
+      "sourceIngredientCount": 15,
+      "normalisedIngredientCount": 15,
+      "sourceYield": "16",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 190.5,
+        "p": 4.0,
+        "c": 28.0,
+        "f": 8.0,
+        "servingText": "1 slice"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-cottage-cheese-chocolate-chip-cookies",
+      "title": "Cottage Cheese Chocolate Chip Cookies",
+      "source": "https://www.skinnytaste.com/cottage-cheese-chocolate-chip-cookies/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:32.105630+00:00",
+      "pageHash": "e9e99a12497697d5a1aea971effa1de52d283383db61689705f64eb2c969533c",
+      "sourceIngredientCount": 7,
+      "normalisedIngredientCount": 7,
+      "sourceYield": "8",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 138.0,
+        "p": 5.0,
+        "c": 21.5,
+        "f": 6.5,
+        "servingText": "1 cookie"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-cottage-cheese-queso",
+      "title": "Cottage Cheese Queso",
+      "source": "https://www.skinnytaste.com/cottage-cheese-queso/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.139049+00:00",
+      "pageHash": "bc4bdebe73a1a4738091f547487808ad8f99591b3c7adff9725984e4d23613a4",
+      "sourceIngredientCount": 8,
+      "normalisedIngredientCount": 8,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 94.0,
+        "p": 8.0,
+        "c": 3.0,
+        "f": 5.0,
+        "servingText": "1 /4 cup (generous)"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-cranberry-pistachio-dark-chocolate-bark",
+      "title": "Cranberry Pistachio Dark Chocolate Bark",
+      "source": "https://www.skinnytaste.com/cranberry-pistachio-dark-chocolate-bark/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.524685+00:00",
+      "pageHash": "7fe949ce68b2eac317246ff900871d6d6a6be0561d669f14276627e175e804fb",
+      "sourceIngredientCount": 3,
+      "normalisedIngredientCount": 3,
+      "sourceYield": "14",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 126.6,
+        "p": 2.6,
+        "c": 15.3,
+        "f": 8.1,
+        "servingText": "1 oz (roughly 3-1/2 x 3-1/2\")"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-healthy-cookies",
+      "title": "Healthy Banana Oatmeal Cookies",
+      "source": "https://www.skinnytaste.com/healthy-cookies/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.271827+00:00",
+      "pageHash": "705022c1d7436650143db4937c3812771fb5ba99e4c49778cb5aea3d0c9b1826",
+      "sourceIngredientCount": 3,
+      "normalisedIngredientCount": 3,
+      "sourceYield": "8",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 93.0,
+        "p": 2.0,
+        "c": 15.0,
+        "f": 3.5,
+        "servingText": "2 cookies"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-lemon-cheesecake-yogurt-cups",
+      "title": "Lemon Cheesecake Yogurt Cups",
+      "source": "https://www.skinnytaste.com/lemon-cheesecake-yogurt-cups/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:32.280410+00:00",
+      "pageHash": "e8537585ad28ea0f1faa58ca5da2d87c619f745b8a742d3d0134054542473a61",
+      "sourceIngredientCount": 10,
+      "normalisedIngredientCount": 10,
+      "sourceYield": "12",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 108.0,
+        "p": 3.5,
+        "c": 12.0,
+        "f": 4.5,
+        "servingText": "1 cupcake"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-maple-dijon-sheet-pan-chicken",
+      "title": "Maple Dijon Sheet Pan Chicken",
+      "source": "https://www.skinnytaste.com/maple-dijon-sheet-pan-chicken/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:49:43.497505+00:00",
+      "pageHash": "a9d5dd6774a9a01b2a7a9a9e62470e4d6f49b6026715443d32f746f380df61ce",
+      "sourceIngredientCount": 13,
+      "normalisedIngredientCount": 13,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 361.0,
+        "p": 37.5,
+        "c": 25.5,
+        "f": 14.0,
+        "servingText": "1 ½ cups"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-protein-cookies",
+      "title": "Protein Cookies",
+      "source": "https://www.skinnytaste.com/protein-cookies/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.450407+00:00",
+      "pageHash": "b3034eefc43d1bb74e0aff5d220bee2ca17af41036ac9377ecb6d31cffb20643",
+      "sourceIngredientCount": 9,
+      "normalisedIngredientCount": 9,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 304.0,
+        "p": 12.0,
+        "c": 39.0,
+        "f": 14.5,
+        "servingText": "2 cookies"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-slow-cooker-chicken-and-lentil-soup",
+      "title": "Slow Cooker Lentil and Chicken Soup",
+      "source": "https://www.skinnytaste.com/slow-cooker-chicken-and-lentil-soup/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:49:43.370255+00:00",
+      "pageHash": "c737fa2c767bf2a5bd2cf9bb08d8a24a6c40ae8d8476e7c7271faaef02918261",
+      "sourceIngredientCount": 10,
+      "normalisedIngredientCount": 10,
+      "sourceYield": "8",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 350.0,
+        "p": 29.5,
+        "c": 41.0,
+        "f": 8.5,
+        "servingText": "1 2/3 cup"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-thai-chicken-salad",
+      "title": "Thai Chicken Salad with Light Peanut-Lime Dressing",
+      "source": "https://www.skinnytaste.com/thai-chicken-salad/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:49:43.338857+00:00",
+      "pageHash": "c54337d0cb668d5ddfe565c174b2f34878197c87bd5207010304553e95c1a6fc",
+      "sourceIngredientCount": 18,
+      "normalisedIngredientCount": 18,
+      "sourceYield": "4",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 453.0,
+        "p": 50.0,
+        "c": 30.5,
+        "f": 17.0,
+        "servingText": "2 cups"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-whipped-cottage-cheese-dip",
+      "title": "Whipped Cottage Cheese Dip",
+      "source": "https://www.skinnytaste.com/whipped-cottage-cheese-dip/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:31.641137+00:00",
+      "pageHash": "fbc12b23f1df37833c345d053a246a5b037fef9818557468b005ed911ef699d6",
+      "sourceIngredientCount": 14,
+      "normalisedIngredientCount": 14,
+      "sourceYield": "3",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 151.5,
+        "p": 10.5,
+        "c": 6.0,
+        "f": 10.5,
+        "servingText": "1 /2 cup dip plus toppings"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-yogurt-panna-cotta",
+      "title": "Yogurt Panna Cotta with Macerated Berries",
+      "source": "https://www.skinnytaste.com/yogurt-panna-cotta/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:32.502335+00:00",
+      "pageHash": "0d6195d60f1d89774874e636ee34b7a26329a58b2fe839eeb94f2f2d7039b326",
+      "sourceIngredientCount": 9,
+      "normalisedIngredientCount": 9,
+      "sourceYield": "8",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 82.0,
+        "p": 5.0,
+        "c": 15.0,
+        "f": 0.5,
+        "servingText": "1 ramekin & 1/2 cup berries"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-skinnytaste-zucchini-brownies",
+      "title": "Zucchini Brownies",
+      "source": "https://www.skinnytaste.com/zucchini-brownies/",
+      "publisher": "Skinnytaste",
+      "checkedAt": "2027-01-02T01:50:32.614919+00:00",
+      "pageHash": "e1da4d0278bd94894dca5a871742558588f620e78c9fe7f21eefdf2ad52a7a79",
+      "sourceIngredientCount": 10,
+      "normalisedIngredientCount": 10,
+      "sourceYield": "12",
+      "sourceNutrition": {
+        "basis": "per-serving",
+        "kcal": 179.0,
+        "p": 4.5,
+        "c": 25.0,
+        "f": 9.0,
+        "servingText": "1 brownie"
+      },
+      "normalisationNote": "No source recipe reformulation; unit conversions only."
+    },
+    {
+      "id": "source-panacea-butter-chicken-pasta",
+      "title": "Butter Chicken Pasta",
+      "publisher": "Panacea Palm",
+      "evidence": "User-supplied recipe caption screenshots",
+      "checkedAt": "2027-01-02T02:10:22.451195+00:00",
+      "reviewNotes": [
+        "The full main-ingredient list, five-serving yield and method are visible across the supplied screenshots.",
+        "Retain source measures; any volume-to-weight conversions used for shopping or estimated nutrition must be labelled.",
+        "Do not adopt the caption’s 5–6-day chilled storage claim. Add current conservative food-storage guidance separately and freeze later portions."
+      ]
+    },
+    {
+      "id": "source-panacea-caramelised-onion-chicken-pasta",
+      "title": "Caramelised Onion Chicken Pasta",
+      "publisher": "Panacea Palm",
+      "evidence": "User-supplied recipe caption screenshots",
+      "checkedAt": "2027-01-02T02:10:22.451761+00:00",
+      "reviewNotes": [
+        "Initial covered bake duration is not visible. Do not invent a time and attribute it to the creator.",
+        "Confirm the grouped onion-seasoning amounts before treating the entire ingredient list as measured.",
+        "Retain the source’s four-or-five-serving alternatives and separate creator macro claims."
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "source": "https://eliyaeats.com/healthy-pad-see-ew-over-40g-protein/",
+      "reason": "The source method adds egg white without a measured ingredient line."
+    },
+    {
+      "source": "https://www.budgetbytes.com/egg-muffins/",
+      "reason": "Variable add-ins are a template rather than one fully specified finished recipe."
+    },
+    {
+      "source": "https://eliyaeats.com/yellow-chicken-curry-bowls-high-protein-low-calorie-dinner/",
+      "reason": "Publisher nutrition reports a negative fat value; excluded rather than declaring it verified."
+    }
+  ]
+}

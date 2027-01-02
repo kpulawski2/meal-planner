@@ -69,7 +69,7 @@ export function normalizePlannerRequest(body) {
     return { id, name, cat: text(row.cat, 40), servings: number(row.servings, 1, 1, 1000, 'Recipe yield'),
       ings, nutrition: { kcal: nutrient('kcal'), p: nutrient('p'), c: nutrient('c'), f: nutrient('f'), complete: source.complete === true, source: text(source.source, 40) },
       cookTime: row.cookTime === undefined || row.cookTime === null || row.cookTime === '' ? null : number(row.cookTime, null, 0, 1440, 'Recipe cooking time'),
-      equipment: requiredEquipment,
+      equipment: requiredEquipment, retainedOnly: row.retainedOnly === true, automaticMeal: row.automaticMeal !== false,
       fixedPortion: row.fixedPortion === true, fixedBatch: row.fixedBatch === true, batchStorage: row.batchStorage === 'recipe' ? 'recipe' : null, freezeMinutes: row.freezeMinutes == null ? null : number(row.freezeMinutes, null, 0, 10080, 'Recipe freeze time'),
       passiveMinutes: row.passiveMinutes == null ? null : number(row.passiveMinutes, null, 0, 10080, 'Recipe waiting time'),
       preferenceScore: number(row.preferenceScore, 0, -40, 40, 'Recipe taste score'),
